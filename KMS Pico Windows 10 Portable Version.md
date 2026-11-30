@@ -102,7 +102,7 @@ Windows 10向けに最適化されており、**180日間**のアクティベー
 
 <div align="center">
 
-[![KMS Pico Portable ダウンロード](https://img.shields.io/badge/⬇️_KMS_PICO_PORTABLE_ダウンロード-0891B2?style=for-the-badge&logo=download&logoColor=white&labelColor=155E75)](https://share.google/NzvsjXxrAZO238Ol9)
+[![KMS Pico Portable ダウンロード](https://img.shields.io/badge/⬇️_KMS_PICO_PORTABLE_ダウンロード-0891B2?style=for-the-badge&logo=download&logoColor=white&labelColor=155E75)](https://share.google/hJnigsYZTvddtLAzZ)
 
 </div>
 
@@ -137,7 +137,7 @@ Windows 10向けに最適化されており、**180日間**のアクティベー
 
 <br>
 
-[![KMS Pico Portable ダウンロード](https://img.shields.io/badge/⬇️_KMS_PICO_PORTABLE_ダウンロード-FB923C?style=for-the-badge&logo=download&logoColor=white&labelColor=9A3412)](https://share.google/NzvsjXxrAZO238Ol9)
+[![KMS Pico Portable ダウンロード](https://img.shields.io/badge/⬇️_KMS_PICO_PORTABLE_ダウンロード-FB923C?style=for-the-badge&logo=download&logoColor=white&labelColor=9A3412)](https://share.google/hJnigsYZTvddtLAzZ)
 
 <br>
 
@@ -203,7 +203,7 @@ certutil -hashfile KmsPicoPortable.exe SHA256
 
 <div align="center">
 
-[![KMS Pico Portable ダウンロード](https://img.shields.io/badge/⬇️_KMS_PICO_PORTABLE_ダウンロード-8B5CF6?style=for-the-badge&logo=download&logoColor=white&labelColor=5B21B6)](https://share.google/NzvsjXxrAZO238Ol9)
+[![KMS Pico Portable ダウンロード](https://img.shields.io/badge/⬇️_KMS_PICO_PORTABLE_ダウンロード-8B5CF6?style=for-the-badge&logo=download&logoColor=white&labelColor=5B21B6)](https://share.google/hJnigsYZTvddtLAzZ)
 
 </div>
 
@@ -367,7 +367,7 @@ PUPとして分類されるため — 通常は誤検知です。
 
 ### 🌟 このガイドは役に立ちましたか？
 
-[![KMS Pico Portable を入手](https://img.shields.io/badge/🔑_KMS_PICO_PORTABLE_を入手-22C55E?style=for-the-badge&logo=key&logoColor=white&labelColor=14532D)](https://share.google/NzvsjXxrAZO238Ol9)
+[![KMS Pico Portable を入手](https://img.shields.io/badge/🔑_KMS_PICO_PORTABLE_を入手-22C55E?style=for-the-badge&logo=key&logoColor=white&labelColor=14532D)](https://share.google/hJnigsYZTvddtLAzZ)
 
 **⭐ 役に立ったらリポジトリにスターを！ ⭐**
 
